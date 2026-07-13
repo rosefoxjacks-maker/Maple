@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Buddy",
+  "description": "An AI-powered learning companion that scans textbooks or notes, generates summaries, interactive flashcards, and quizzes, tracks performance, and creates personalized revisions for weak topics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
